@@ -38,8 +38,6 @@ public class DataManager {
 
     // Simpan ke file JSON
     public void simpanKeFile() {
-        System.out.println("Lokasi penyimpanan: " + new File(FILE_PATH).getAbsolutePath());
-
         try (FileWriter writer = new FileWriter(FILE_PATH)) {
             Gson gson = new Gson();
             gson.toJson(daftarPengeluaran, writer);
